@@ -1,0 +1,278 @@
+{
+  "productId": 3546345,
+  "name": "Hamburguesa Clásica",
+  "price": 15.90,
+  "groupAttributes": [
+    {
+      "groupAttributeId": "241887",
+      "groupAttributeType": {
+        "groupAttributeTypeId": "1826",
+        "name": "Elige el tipo de pan"
+      },
+      "description": "Tipo de pan para la hamburguesa",
+      "quantityInformation": {
+        "groupAttributeQuantity": 1,
+        "showPricePerProduct": true,
+        "isShown": true,
+        "isEditable": true,
+        "isVerified": true,
+        "verifyValue": "EqualThan"
+      },
+      "attributes": [
+        {
+          "productId": 13300,
+          "attributeId": 968636,
+          "name": "Pan Premium",
+          "defaultQuantity": 1,
+          "maxQuantity": 1,
+          "priceImpactAmount": 2.50,
+          "isRequired": false,
+          "negativeAttributeId": null,
+          "order": 0,
+          "statusId": "A",
+          "urlImage": null
+        },
+        {
+          "productId": 13301,
+          "attributeId": 968637,
+          "name": "Pan Integral",
+          "defaultQuantity": 0,
+          "maxQuantity": 1,
+          "priceImpactAmount": 1.50,
+          "isRequired": false,
+          "negativeAttributeId": null,
+          "order": 1,
+          "statusId": "A",
+          "urlImage": null
+        },
+        {
+          "productId": 13302,
+          "attributeId": 968638,
+          "name": "Pan Clásico",
+          "defaultQuantity": 1,
+          "maxQuantity": 1,
+          "priceImpactAmount": 0.00,
+          "isRequired": true,
+          "negativeAttributeId": null,
+          "order": 2,
+          "statusId": "A",
+          "urlImage": null
+        }
+      ],
+      "order": 1
+    },
+    {
+      "groupAttributeId": "241888",
+      "groupAttributeType": {
+        "groupAttributeTypeId": "1827",
+        "name": "Elige la carne"
+      },
+      "description": "Tipo de carne para la hamburguesa",
+      "quantityInformation": {
+        "groupAttributeQuantity": 1,
+        "showPricePerProduct": true,
+        "isShown": true,
+        "isEditable": true,
+        "isVerified": true,
+        "verifyValue": "EqualThan"
+      },
+      "attributes": [
+        {
+          "productId": 13303,
+          "attributeId": 968639,
+          "name": "Carne de Res",
+          "defaultQuantity": 1,
+          "maxQuantity": 2,
+          "priceImpactAmount": 0.00,
+          "isRequired": true,
+          "negativeAttributeId": null,
+          "order": 0,
+          "statusId": "A",
+          "urlImage": null
+        },
+        {
+          "productId": 13304,
+          "attributeId": 968640,
+          "name": "Carne de Pollo",
+          "defaultQuantity": 0,
+          "maxQuantity": 2,
+          "priceImpactAmount": -1.00,
+          "isRequired": false,
+          "negativeAttributeId": 968639,
+          "order": 1,
+          "statusId": "A",
+          "urlImage": null
+        },
+        {
+          "productId": 13305,
+          "attributeId": 968641,
+          "name": "Carne Vegana",
+          "defaultQuantity": 0,
+          "maxQuantity": 1,
+          "priceImpactAmount": 3.00,
+          "isRequired": false,
+          "negativeAttributeId": 968639,
+          "order": 2,
+          "statusId": "A",
+          "urlImage": null
+        }
+      ],
+      "order": 2
+    },
+    {
+      "groupAttributeId": "241889",
+      "groupAttributeType": {
+        "groupAttributeTypeId": "1828",
+        "name": "Ingredientes adicionales"
+      },
+      "description": "Ingredientes extra para personalizar",
+      "quantityInformation": {
+        "groupAttributeQuantity": 5,
+        "showPricePerProduct": true,
+        "isShown": true,
+        "isEditable": true,
+        "isVerified": true,
+        "verifyValue": "LowerEqualThan"
+      },
+      "attributes": [
+        {
+          "productId": 13306,
+          "attributeId": 968642,
+          "name": "Queso Cheddar",
+          "defaultQuantity": 0,
+          "maxQuantity": 3,
+          "priceImpactAmount": 1.50,
+          "isRequired": false,
+          "negativeAttributeId": null,
+          "order": 0,
+          "statusId": "A",
+          "urlImage": null
+        },
+        {
+          "productId": 13307,
+          "attributeId": 968643,
+          "name": "Bacon",
+          "defaultQuantity": 0,
+          "maxQuantity": 2,
+          "priceImpactAmount": 2.00,
+          "isRequired": false,
+          "negativeAttributeId": null,
+          "order": 1,
+          "statusId": "A",
+          "urlImage": null
+        },
+        {
+          "productId": 13308,
+          "attributeId": 968644,
+          "name": "Lechuga",
+          "defaultQuantity": 0,
+          "maxQuantity": 1,
+          "priceImpactAmount": 0.50,
+          "isRequired": false,
+          "negativeAttributeId": null,
+          "order": 2,
+          "statusId": "A",
+          "urlImage": null
+        },
+        {
+          "productId": 13309,
+          "attributeId": 968645,
+          "name": "Tomate",
+          "defaultQuantity": 0,
+          "maxQuantity": 2,
+          "priceImpactAmount": 0.50,
+          "isRequired": false,
+          "negativeAttributeId": null,
+          "order": 3,
+          "statusId": "A",
+          "urlImage": null
+        },
+        {
+          "productId": 13310,
+          "attributeId": 968646,
+          "name": "Cebolla",
+          "defaultQuantity": 0,
+          "maxQuantity": 1,
+          "priceImpactAmount": 0.30,
+          "isRequired": false,
+          "negativeAttributeId": null,
+          "order": 4,
+          "statusId": "A",
+          "urlImage": null
+        }
+      ],
+      "order": 3
+    },
+    {
+      "groupAttributeId": "241890",
+      "groupAttributeType": {
+        "groupAttributeTypeId": "1829",
+        "name": "Salsas"
+      },
+      "description": "Salsas para acompañar",
+      "quantityInformation": {
+        "groupAttributeQuantity": 2,
+        "showPricePerProduct": false,
+        "isShown": true,
+        "isEditable": true,
+        "isVerified": true,
+        "verifyValue": "LowerEqualThan"
+      },
+      "attributes": [
+        {
+          "productId": 13311,
+          "attributeId": 968647,
+          "name": "Ketchup",
+          "defaultQuantity": 0,
+          "maxQuantity": 2,
+          "priceImpactAmount": 0.00,
+          "isRequired": false,
+          "negativeAttributeId": null,
+          "order": 0,
+          "statusId": "A",
+          "urlImage": null
+        },
+        {
+          "productId": 13312,
+          "attributeId": 968648,
+          "name": "Mayonesa",
+          "defaultQuantity": 0,
+          "maxQuantity": 2,
+          "priceImpactAmount": 0.00,
+          "isRequired": false,
+          "negativeAttributeId": null,
+          "order": 1,
+          "statusId": "A",
+          "urlImage": null
+        },
+        {
+          "productId": 13313,
+          "attributeId": 968649,
+          "name": "Mostaza",
+          "defaultQuantity": 0,
+          "maxQuantity": 1,
+          "priceImpactAmount": 0.00,
+          "isRequired": false,
+          "negativeAttributeId": null,
+          "order": 2,
+          "statusId": "A",
+          "urlImage": null
+        },
+        {
+          "productId": 13314,
+          "attributeId": 968650,
+          "name": "Salsa BBQ",
+          "defaultQuantity": 0,
+          "maxQuantity": 1,
+          "priceImpactAmount": 0.50,
+          "isRequired": false,
+          "negativeAttributeId": null,
+          "order": 3,
+          "statusId": "A",
+          "urlImage": null
+        }
+      ],
+      "order": 4
+    }
+  ]
+}

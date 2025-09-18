@@ -1,0 +1,362 @@
+{
+  "info": {
+    "name": "Cart Solution API - Prueba Técnica",
+    "description": "Colección simple para probar la funcionalidad básica del carrito de compras",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "version": "1.0.0"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:51100"
+    }
+  ],
+  "item": [
+    {
+      "name": "Flujo Principal",
+      "item": [
+        {
+          "name": "Obtener carrito",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Agregar hamburguesa básica",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 3546345,\n  \"quantity\": 1,\n  \"groups\": [\n    {\n      \"groupAttributeId\": \"241887\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968638,\n          \"quantity\": 1\n        }\n      ]\n    },\n    {\n      \"groupAttributeId\": \"241888\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968639,\n          \"quantity\": 1\n        }\n      ]\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart/items",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart", "items"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Verificar item agregado",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Agregar hamburguesa premium",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 3546345,\n  \"quantity\": 2,\n  \"groups\": [\n    {\n      \"groupAttributeId\": \"241887\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968636,\n          \"quantity\": 1\n        }\n      ]\n    },\n    {\n      \"groupAttributeId\": \"241888\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968639,\n          \"quantity\": 1\n        }\n      ]\n    },\n    {\n      \"groupAttributeId\": \"241889\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968642,\n          \"quantity\": 2\n        },\n        {\n          \"attributeId\": 968643,\n          \"quantity\": 1\n        }\n      ]\n    },\n    {\n      \"groupAttributeId\": \"241890\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968647,\n          \"quantity\": 1\n        }\n      ]\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart/items",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart", "items"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar item",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"quantity\": 2,\n  \"groups\": [\n    {\n      \"groupAttributeId\": \"241887\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968637,\n          \"quantity\": 1\n        }\n      ]\n    },\n    {\n      \"groupAttributeId\": \"241888\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968640,\n          \"quantity\": 1\n        }\n      ]\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart/items/3546345",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart", "items", "3546345"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cambiar cantidad",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"quantity\": 5\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart/items/3546345/quantity",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart", "items", "3546345", "quantity"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar item",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart/items/3546345",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart", "items", "3546345"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Verificar carrito vacío",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Casos de Error",
+      "item": [
+        {
+          "name": "Error - Grupo inexistente",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 3546345,\n  \"quantity\": 1,\n  \"groups\": [\n    {\n      \"groupAttributeId\": \"999999\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968638,\n          \"quantity\": 1\n        }\n      ]\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart/items",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart", "items"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error - Atributo incorrecto",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 3546345,\n  \"quantity\": 1,\n  \"groups\": [\n    {\n      \"groupAttributeId\": \"241887\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968639,\n          \"quantity\": 1\n        }\n      ]\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart/items",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart", "items"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error - Cantidad máxima excedida",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 3546345,\n  \"quantity\": 1,\n  \"groups\": [\n    {\n      \"groupAttributeId\": \"241887\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968636,\n          \"quantity\": 5\n        }\n      ]\n    },\n    {\n      \"groupAttributeId\": \"241888\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968639,\n          \"quantity\": 1\n        }\n      ]\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart/items",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart", "items"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error - Atributos incompatibles",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 3546345,\n  \"quantity\": 1,\n  \"groups\": [\n    {\n      \"groupAttributeId\": \"241887\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968638,\n          \"quantity\": 1\n        }\n      ]\n    },\n    {\n      \"groupAttributeId\": \"241888\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968639,\n          \"quantity\": 1\n        },\n        {\n          \"attributeId\": 968640,\n          \"quantity\": 1\n        }\n      ]\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart/items",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart", "items"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error - Cantidad de grupo incorrecta",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productId\": 3546345,\n  \"quantity\": 1,\n  \"groups\": [\n    {\n      \"groupAttributeId\": \"241887\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968636,\n          \"quantity\": 1\n        },\n        {\n          \"attributeId\": 968637,\n          \"quantity\": 1\n        }\n      ]\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart/items",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart", "items"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Error - Item no existe para actualizar",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"quantity\": 1,\n  \"groups\": [\n    {\n      \"groupAttributeId\": \"241887\",\n      \"attributes\": [\n        {\n          \"attributeId\": 968638,\n          \"quantity\": 1\n        }\n      ]\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/v1/cart/items/9999999",
+              "host": ["{{baseUrl}}"],
+              "path": ["v1", "cart", "items", "9999999"]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
